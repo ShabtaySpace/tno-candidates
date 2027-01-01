@@ -73,13 +73,14 @@ To our knowledge, there is no earlier public report of ESF-002. Searches conduct
 
 ## Files in this Zenodo record
 
-`README.md`, `candidate.csv`, `id-card-ESF002.png`, and `illustration-ESF002.png` can be opened directly. `data-and-figures.zip` holds the full data, figures, ADES astrometry, and cryptographic date stamp.
+`README.md`, `candidate.csv`, `id-card-ESF002.png`, `fig1-ESF002-decam-detections.png`, and `illustration-ESF002.png` can be opened directly. `data-and-figures.zip` holds the full data, figures, ADES astrometry, and cryptographic date stamp.
 
 | File | Content |
 |---|---|
 | `README.md` | This summary |
 | `candidate.csv` | Machine-readable table of all orbital, dynamical, and physical parameters |
-| `id-card-ESF002.png` | One-page mission-control summary card (the surface image is an artist's illustration) |
+| `id-card-ESF002.png` | One-page mission-control summary card (includes both the artist's illustration and the real 2014/2015/2019 DECam `ON − OFF` telescope detections) |
+| `fig1-ESF002-decam-detections.png` | Full three-opposition raw DECam FITS `ON`, `OFF`, `ON − OFF`, and normalized residual verification grid (2014, 2015, 2019) |
 | `illustration-ESF002.png` | Widescreen NASA-style artist's illustration with minimal telemetry overlay (`ILLUSTRATION, NOT A PHOTOGRAPH`) |
 | `data-and-figures.zip` | Contains `astrometry/` (17-exposure `W84` ADES PSV & JSON), `fits/` (`DE440` orbit + 6×6 covariance + 10 Myr dynamics + photometry JSONs), `figures/` (Figures 1–4, PDF ID card, clean & labeled illustrations), and `date-stamp/` (`STATEMENT.txt`, OpenTimestamps `.ots` proof, `SHA256SUMS.txt`) |
 
