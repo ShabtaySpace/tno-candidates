@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use these data or figures, please cite this record."
+title: "A resonant 3:2 trans-Neptunian object candidate from public DECam images: ESF-002"
+authors:
+  - family-names: "Shabtay"
+    given-names: "Ori"
+date-released: "2027-01-01"
+version: "1.0"
+license: "CC-BY-4.0"
+repository-code: "https://github.com/ShabtaySpace/tno-candidates/tree/ESF-002"
