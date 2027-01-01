@@ -1,0 +1,9 @@
+[1] JPL SBDB (2027-01-01): 31 Plutinos in (a,e,i) box | 6D matches=0 | nearest Node=3.59 deg
+[2] SkyBoT 2014-05-08: in_600"=1 | within_120"=0
+[2] SkyBoT 2015-05-20: in_600"=10 | within_120"=0
+[2] SkyBoT 2019-05-13: in_600"=5 | within_120"=0
+[3] MPC (MPC_distant): <urlopen error timed out>
+[3] MPC (WWW_MPC_distant): <urlopen error timed out>
+[4] Lowell ASTORB HEAD: Last-Modified=Fri, 01 Jan 2027 05:02:37 GMT | size=113525334
+[5] JPL SBDB ALL distant (a > 25 AU) live count on 2027-01-01: 10292 objects!
+SAVED -> <local_archive>\NOVELTY_PART4_2027-01-01.json

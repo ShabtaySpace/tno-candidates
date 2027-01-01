@@ -1,0 +1,433 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ades version="2022">
+  <obsBlock>
+    <obsContext>
+      <observatory>
+        <mpcCode>W84</mpcCode>
+        <name>Cerro Tololo Inter-American Observatory-DECam</name>
+      </observatory>
+      <submitter>
+        <name>O. Shabtay</name>
+      </submitter>
+      <observers>
+        <name>C. Smith</name>
+      </observers>
+      <measurers>
+        <name>O. Shabtay</name>
+      </measurers>
+      <telescope>
+        <name>Victor M. Blanco 4-m Telescope (DECam)</name>
+        <design>Reflector</design>
+        <aperture>4.0</aperture>
+        <detector>CCD</detector>
+        <fRatio>2.7</fRatio>
+      </telescope>
+      <comment>
+        <line>Archival DECam (W84) candidate ESF-002; NOIRLab program 2014A-0412 (PI: Rest).</line>
+        <line>Astrometry extracted from public NOIRLab NSC DR2 (Gaia2; Nidever et al. 2021).</line>
+        <line>obsTime: UTC midpoint (MJD-OBS + 75.0s). DECam natural r mag omitted (MPC band r deprecated).</line>
+        <line>Verification archive (local Rev 04; prior v1.0 concept DOI 10.5281/zenodo.25869185).</line>
+      </comment>
+    </obsContext>
+    <obsData>
+      <optical>
+        <trkSub>ESF002</trkSub>
+        <mode>CCD</mode>
+        <stn>W84</stn>
+        <obsTime>2014-03-29T05:55:59.716Z</obsTime>
+        <ra>242.9843715</ra>
+        <dec>-19.0495741</dec>
+        <rmsRA>0.10</rmsRA>
+        <rmsDec>0.10</rmsDec>
+        <astCat>Gaia2</astCat>
+        <remarks>NOIRLab 2014A-0412; EXPNUM=296670; CCD 17; NSC DR2 DECam r=22.73 AB omitted (MPC r deprecated)</remarks>
+      </optical>
+      <optical>
+        <trkSub>ESF002</trkSub>
+        <mode>CCD</mode>
+        <stn>W84</stn>
+        <obsTime>2014-03-29T05:58:58.042Z</obsTime>
+        <ra>242.9843430</ra>
+        <dec>-19.0495481</dec>
+        <rmsRA>0.10</rmsRA>
+        <rmsDec>0.10</rmsDec>
+        <astCat>Gaia2</astCat>
+        <remarks>NOIRLab 2014A-0412; EXPNUM=296671; CCD 17; NSC DR2 DECam r=22.54 AB omitted (MPC r deprecated)</remarks>
+      </optical>
+    </obsData>
+  </obsBlock>
+  <obsBlock>
+    <obsContext>
+      <observatory>
+        <mpcCode>W84</mpcCode>
+        <name>Cerro Tololo Inter-American Observatory-DECam</name>
+      </observatory>
+      <submitter>
+        <name>O. Shabtay</name>
+      </submitter>
+      <observers>
+        <name>H. Bouy</name>
+      </observers>
+      <measurers>
+        <name>O. Shabtay</name>
+      </measurers>
+      <telescope>
+        <name>Victor M. Blanco 4-m Telescope (DECam)</name>
+        <design>Reflector</design>
+        <aperture>4.0</aperture>
+        <detector>CCD</detector>
+        <fRatio>2.7</fRatio>
+      </telescope>
+      <comment>
+        <line>Archival DECam (W84) candidate ESF-002; NOIRLab program 2014A-0035 (PI: H. Bouy).</line>
+        <line>Astrometry extracted from public NOIRLab NSC DR2 (Gaia2; Nidever et al. 2021).</line>
+        <line>obsTime: UTC midpoint (MJD-OBS + 35.0s). DECam natural i mag omitted (MPC band i deprecated).</line>
+      </comment>
+    </obsContext>
+    <obsData>
+      <optical>
+        <trkSub>ESF002</trkSub>
+        <mode>CCD</mode>
+        <stn>W84</stn>
+        <obsTime>2014-05-08T07:25:06.323Z</obsTime>
+        <ra>242.1828167</ra>
+        <dec>-18.7938933</dec>
+        <rmsRA>0.10</rmsRA>
+        <rmsDec>0.10</rmsDec>
+        <astCat>Gaia2</astCat>
+        <remarks>NOIRLab 2014A-0035; EXPNUM=312168; CCD 53; NSC DR2 DECam i=21.51 AB omitted (MPC i deprecated)</remarks>
+      </optical>
+      <optical>
+        <trkSub>ESF002</trkSub>
+        <mode>CCD</mode>
+        <stn>W84</stn>
+        <obsTime>2014-05-08T07:26:43.957Z</obsTime>
+        <ra>242.1827927</ra>
+        <dec>-18.7939006</dec>
+        <rmsRA>0.10</rmsRA>
+        <rmsDec>0.10</rmsDec>
+        <astCat>Gaia2</astCat>
+        <remarks>NOIRLab 2014A-0035; EXPNUM=312169; CCD 47; NSC DR2 DECam i=21.36 AB omitted (MPC i deprecated)</remarks>
+      </optical>
+      <optical>
+        <trkSub>ESF002</trkSub>
+        <mode>CCD</mode>
+        <stn>W84</stn>
+        <obsTime>2014-05-08T07:28:21.528Z</obsTime>
+        <ra>242.1827826</ra>
+        <dec>-18.7938960</dec>
+        <rmsRA>0.10</rmsRA>
+        <rmsDec>0.10</rmsDec>
+        <astCat>Gaia2</astCat>
+        <remarks>NOIRLab 2014A-0035; EXPNUM=312170; CCD 56; NSC DR2 DECam i=21.37 AB omitted (MPC i deprecated)</remarks>
+      </optical>
+      <optical>
+        <trkSub>ESF002</trkSub>
+        <mode>CCD</mode>
+        <stn>W84</stn>
+        <obsTime>2014-05-08T07:31:40.544Z</obsTime>
+        <ra>242.1827052</ra>
+        <dec>-18.7938475</dec>
+        <rmsRA>0.10</rmsRA>
+        <rmsDec>0.10</rmsDec>
+        <astCat>Gaia2</astCat>
+        <remarks>NOIRLab 2014A-0035; EXPNUM=312172; CCD 58; NSC DR2 DECam i=21.44 AB omitted (MPC i deprecated)</remarks>
+      </optical>
+      <optical>
+        <trkSub>ESF002</trkSub>
+        <mode>CCD</mode>
+        <stn>W84</stn>
+        <obsTime>2014-05-08T07:33:19.163Z</obsTime>
+        <ra>242.1826613</ra>
+        <dec>-18.7938603</dec>
+        <rmsRA>0.10</rmsRA>
+        <rmsDec>0.10</rmsDec>
+        <astCat>Gaia2</astCat>
+        <remarks>NOIRLab 2014A-0035; EXPNUM=312173; CCD 53; NSC DR2 DECam i=21.52 AB omitted (MPC i deprecated)</remarks>
+      </optical>
+    </obsData>
+  </obsBlock>
+  <obsBlock>
+    <obsContext>
+      <observatory>
+        <mpcCode>W84</mpcCode>
+        <name>Cerro Tololo Inter-American Observatory-DECam</name>
+      </observatory>
+      <submitter>
+        <name>O. Shabtay</name>
+      </submitter>
+      <observers>
+        <name>D. Herrera</name>
+        <name>D. James</name>
+      </observers>
+      <measurers>
+        <name>O. Shabtay</name>
+      </measurers>
+      <telescope>
+        <name>Victor M. Blanco 4-m Telescope (DECam)</name>
+        <design>Reflector</design>
+        <aperture>4.0</aperture>
+        <detector>CCD</detector>
+        <fRatio>2.7</fRatio>
+      </telescope>
+      <comment>
+        <line>Archival DECam (W84) candidate ESF-002; NOIRLab program 2013B-0536 (PI: Allen).</line>
+        <line>Astrometry and native DECam VR mag from public NOIRLab NSC DR2 (Gaia2; Nidever et al. 2021).</line>
+        <line>obsTime: UTC midpoint (MJD-OBS + 20.0s; 40s exposure).</line>
+      </comment>
+    </obsContext>
+    <obsData>
+      <optical>
+        <trkSub>ESF002</trkSub>
+        <mode>CCD</mode>
+        <stn>W84</stn>
+        <obsTime>2015-05-20T08:19:26.472Z</obsTime>
+        <ra>244.5236471</ra>
+        <dec>-18.3926780</dec>
+        <rmsRA>0.10</rmsRA>
+        <rmsDec>0.10</rmsDec>
+        <astCat>Gaia2</astCat>
+        <mag>21.93</mag>
+        <band>VR</band>
+        <remarks>NOIRLab 2013B-0536; EXPNUM=439020; CCD 29; NSC DR2 native DECam VR</remarks>
+      </optical>
+    </obsData>
+  </obsBlock>
+  <obsBlock>
+    <obsContext>
+      <observatory>
+        <mpcCode>W84</mpcCode>
+        <name>Cerro Tololo Inter-American Observatory-DECam</name>
+      </observatory>
+      <submitter>
+        <name>O. Shabtay</name>
+      </submitter>
+      <observers>
+        <name>D. Herrera</name>
+      </observers>
+      <measurers>
+        <name>O. Shabtay</name>
+      </measurers>
+      <telescope>
+        <name>Victor M. Blanco 4-m Telescope (DECam)</name>
+        <design>Reflector</design>
+        <aperture>4.0</aperture>
+        <detector>CCD</detector>
+        <fRatio>2.7</fRatio>
+      </telescope>
+      <comment>
+        <line>Archival DECam (W84) candidate ESF-002; NOIRLab program 2013B-0536 (PI: Allen).</line>
+        <line>Astrometry and native DECam VR mag from public NOIRLab NSC DR2 (Gaia2; Nidever et al. 2021).</line>
+        <line>obsTime: UTC midpoint (MJD-OBS + 20.0s; 40s exposure).</line>
+      </comment>
+    </obsContext>
+    <obsData>
+      <optical>
+        <trkSub>ESF002</trkSub>
+        <mode>CCD</mode>
+        <stn>W84</stn>
+        <obsTime>2015-05-23T08:55:04.422Z</obsTime>
+        <ra>244.4404900</ra>
+        <dec>-18.3719407</dec>
+        <rmsRA>0.10</rmsRA>
+        <rmsDec>0.10</rmsDec>
+        <astCat>Gaia2</astCat>
+        <mag>22.00</mag>
+        <band>VR</band>
+        <remarks>NOIRLab 2013B-0536; EXPNUM=440988; CCD 29; NSC DR2 native DECam VR</remarks>
+      </optical>
+    </obsData>
+  </obsBlock>
+  <obsBlock>
+    <obsContext>
+      <observatory>
+        <mpcCode>W84</mpcCode>
+        <name>Cerro Tololo Inter-American Observatory-DECam</name>
+      </observatory>
+      <submitter>
+        <name>O. Shabtay</name>
+      </submitter>
+      <observers>
+        <name>C. Fuentes</name>
+      </observers>
+      <measurers>
+        <name>O. Shabtay</name>
+      </measurers>
+      <telescope>
+        <name>Victor M. Blanco 4-m Telescope (DECam)</name>
+        <design>Reflector</design>
+        <aperture>4.0</aperture>
+        <detector>CCD</detector>
+        <fRatio>2.7</fRatio>
+      </telescope>
+      <comment>
+        <line>Archival DECam (W84) candidate ESF-002; NOIRLab program 2015A-0610 (PI: C. Fuentes).</line>
+        <line>Astrometry from public DAD DR2 tracklet G5sI1aC (DECam CP PLVER=V3.7; 300s VR).</line>
+        <line>Parent PLVER=V3.7 headers omit astCat (and movmpc col 72 is blank); astCat=UNK avoids guess.</line>
+        <line>Shared tracklet aggregate VR=22.5 omitted from ADES mag/band fields.</line>
+      </comment>
+    </obsContext>
+    <obsData>
+      <optical>
+        <trkSub>ESF002</trkSub>
+        <mode>CCD</mode>
+        <stn>W84</stn>
+        <obsTime>2015-06-21T01:59:10.879Z</obsTime>
+        <ra>243.6711670</ra>
+        <dec>-18.1903610</dec>
+        <rmsRA>0.10</rmsRA>
+        <rmsDec>0.10</rmsDec>
+        <astCat>UNK</astCat>
+        <remarks>NOIRLab 2015A-0610; EXPNUM=452554; CCD 40; DAD DR2 PLVER=V3.7 (astCat UNK); aggregate VR=22.5 omitted</remarks>
+      </optical>
+      <optical>
+        <trkSub>ESF002</trkSub>
+        <mode>CCD</mode>
+        <stn>W84</stn>
+        <obsTime>2015-06-21T03:38:35.632Z</obsTime>
+        <ra>243.6694580</ra>
+        <dec>-18.1899720</dec>
+        <rmsRA>0.10</rmsRA>
+        <rmsDec>0.10</rmsDec>
+        <astCat>UNK</astCat>
+        <remarks>NOIRLab 2015A-0610; EXPNUM=452572; CCD 40; DAD DR2 PLVER=V3.7 (astCat UNK); aggregate VR=22.5 omitted</remarks>
+      </optical>
+      <optical>
+        <trkSub>ESF002</trkSub>
+        <mode>CCD</mode>
+        <stn>W84</stn>
+        <obsTime>2015-06-22T04:31:57.628Z</obsTime>
+        <ra>243.6441250</ra>
+        <dec>-18.1843060</dec>
+        <rmsRA>0.10</rmsRA>
+        <rmsDec>0.10</rmsDec>
+        <astCat>UNK</astCat>
+        <remarks>NOIRLab 2015A-0610; EXPNUM=452838; CCD 40; DAD DR2 PLVER=V3.7 (astCat UNK); low throughput MAGZERO=30.19; aggregate VR=22.5 omitted</remarks>
+      </optical>
+      <optical>
+        <trkSub>ESF002</trkSub>
+        <mode>CCD</mode>
+        <stn>W84</stn>
+        <obsTime>2015-06-22T06:15:25.442Z</obsTime>
+        <ra>243.6422920</ra>
+        <dec>-18.1838330</dec>
+        <rmsRA>0.10</rmsRA>
+        <rmsDec>0.10</rmsDec>
+        <astCat>UNK</astCat>
+        <remarks>NOIRLab 2015A-0610; EXPNUM=452856; CCD 40; DAD DR2 PLVER=V3.7 (astCat UNK); aggregate VR=22.5 omitted</remarks>
+      </optical>
+    </obsData>
+  </obsBlock>
+  <obsBlock>
+    <obsContext>
+      <observatory>
+        <mpcCode>W84</mpcCode>
+        <name>Cerro Tololo Inter-American Observatory-DECam</name>
+      </observatory>
+      <submitter>
+        <name>O. Shabtay</name>
+      </submitter>
+      <observers>
+        <name>A. Drlica-Wagner</name>
+        <name>E. Nielsen</name>
+      </observers>
+      <measurers>
+        <name>O. Shabtay</name>
+      </measurers>
+      <telescope>
+        <name>Victor M. Blanco 4-m Telescope (DECam)</name>
+        <design>Reflector</design>
+        <aperture>4.0</aperture>
+        <detector>CCD</detector>
+        <fRatio>2.7</fRatio>
+      </telescope>
+      <comment>
+        <line>Archival DECam (W84) candidate ESF-002; NOIRLab program 2019A-0305 (DELVE; PI: Drlica-Wagner).</line>
+        <line>Astrometry extracted from public NOIRLab NSC DR2 (Gaia2; Nidever et al. 2021).</line>
+        <line>obsTime: UTC midpoint (MJD-OBS + 45.0s). DECam natural g/i mags omitted (MPC g/i deprecated).</line>
+      </comment>
+    </obsContext>
+    <obsData>
+      <optical>
+        <trkSub>ESF002</trkSub>
+        <mode>CCD</mode>
+        <stn>W84</stn>
+        <obsTime>2019-05-13T08:55:32.135Z</obsTime>
+        <ra>255.1840368</ra>
+        <dec>-16.8234583</dec>
+        <rmsRA>0.10</rmsRA>
+        <rmsDec>0.10</rmsDec>
+        <astCat>Gaia2</astCat>
+        <remarks>NOIRLab 2019A-0305; EXPNUM=857520; CCD 45; NSC DR2 DECam g=23.33 AB omitted (MPC g deprecated)</remarks>
+      </optical>
+      <optical>
+        <trkSub>ESF002</trkSub>
+        <mode>CCD</mode>
+        <stn>W84</stn>
+        <obsTime>2019-05-14T05:33:24.346Z</obsTime>
+        <ra>255.1629707</ra>
+        <dec>-16.8184933</dec>
+        <rmsRA>0.10</rmsRA>
+        <rmsDec>0.10</rmsDec>
+        <astCat>Gaia2</astCat>
+        <remarks>NOIRLab 2019A-0305; EXPNUM=857810; CCD 18; NSC DR2 DECam i=21.71 AB omitted (MPC i deprecated)</remarks>
+      </optical>
+      <optical>
+        <trkSub>ESF002</trkSub>
+        <mode>CCD</mode>
+        <stn>W84</stn>
+        <obsTime>2019-05-14T09:06:55.231Z</obsTime>
+        <ra>255.1592136</ra>
+        <dec>-16.8176498</dec>
+        <rmsRA>0.10</rmsRA>
+        <rmsDec>0.10</rmsDec>
+        <astCat>Gaia2</astCat>
+        <remarks>NOIRLab 2019A-0305; EXPNUM=857916; CCD 18; NSC DR2 DECam g=23.42 AB omitted (MPC g deprecated)</remarks>
+      </optical>
+    </obsData>
+  </obsBlock>
+  <obsBlock>
+    <obsContext>
+      <observatory>
+        <mpcCode>W84</mpcCode>
+        <name>Cerro Tololo Inter-American Observatory-DECam</name>
+      </observatory>
+      <submitter>
+        <name>O. Shabtay</name>
+      </submitter>
+      <observers>
+        <name>M. McNanna</name>
+        <name>A. Hughes</name>
+      </observers>
+      <measurers>
+        <name>O. Shabtay</name>
+      </measurers>
+      <telescope>
+        <name>Victor M. Blanco 4-m Telescope (DECam)</name>
+        <design>Reflector</design>
+        <aperture>4.0</aperture>
+        <detector>CCD</detector>
+        <fRatio>2.7</fRatio>
+      </telescope>
+      <comment>
+        <line>Archival DECam (W84) candidate ESF-002; NOIRLab program 2019A-0305 (DELVE; PI: Drlica-Wagner).</line>
+        <line>Astrometry extracted from public NOIRLab NSC DR2 (Gaia2; Nidever et al. 2021).</line>
+        <line>obsTime: UTC midpoint (MJD-OBS + 45.0s). DECam natural g mag omitted (MPC band g deprecated).</line>
+      </comment>
+    </obsContext>
+    <obsData>
+      <optical>
+        <trkSub>ESF002</trkSub>
+        <mode>CCD</mode>
+        <stn>W84</stn>
+        <obsTime>2019-06-06T06:25:33.536Z</obsTime>
+        <ra>254.5496470</ra>
+        <dec>-16.6944949</dec>
+        <rmsRA>0.10</rmsRA>
+        <rmsDec>0.10</rmsDec>
+        <astCat>Gaia2</astCat>
+        <remarks>NOIRLab 2019A-0305; EXPNUM=862643; CCD 46; NSC DR2 DECam g=22.91 AB omitted (MPC g deprecated)</remarks>
+      </optical>
+    </obsData>
+  </obsBlock>
+</ades>

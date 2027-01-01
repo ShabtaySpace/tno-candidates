@@ -1,0 +1,16 @@
+Top 5 closest Plutinos in live 2027-01-01 JPL SBDB to ESF-002 (a=39.350, e=0.2407, i=17.662, Node=236.68, Peri=5.42):
+         (2026 EL146)         : a=39.410 e=0.2756 i=18.13 | Node=230.96 (dNode=5.72 deg) | Peri=9.37 (dPeri=3.95 deg)
+         (2014 GJ54)          : a=39.270 e=0.2704 i=17.28 | Node=233.09 (dNode=3.59 deg) | Peri=37.35 (dPeri=31.93 deg)
+  469362 (2001 KB77)          : a=39.370 e=0.2794 i=17.53 | Node=223.05 (dNode=13.63 deg) | Peri=52.75 (dPeri=47.33 deg)
+         (2021 LE57)          : a=39.220 e=0.2727 i=16.83 | Node=165.72 (dNode=70.96 deg) | Peri=25.56 (dPeri=20.14 deg)
+  612772 (2004 FU148)         : a=39.390 e=0.2260 i=16.65 | Node=197.90 (dNode=38.78 deg) | Peri=82.01 (dPeri=76.59 deg)
+
+Giorgi Zenodo 25157200: updated=2026-12-23T08:36:57.031280+00:00 | files=9
+
+Restricted/Zero-file Zenodo TNO records (2026-12-26..2027-01-01) audited:
+  Zenodo 25858536 (2027-01-01, access=restricted, files=0): 'ELC43A1: A Long-Lived, High-Inclination (i = 43.46 deg) Uranus-Crossing Cen' | desc_match=False
+  Zenodo 25768138 (2026-12-29, access=restricted, files=0): 'Archival CTIO/DECam Precoveries and 1 Gyr Dynamics of Four Rubin Extreme Tr' | desc_match=False
+  Zenodo 25761188 (2026-12-29, access=restricted, files=0): 'Archival CFHT MegaPrime Precoveries of Four High-Inclination (i > 30 deg) R' | desc_match=False
+  Zenodo 25760538 (2026-12-29, access=restricted, files=0): 'Decade-Scale DECam Precoveries and Two-Timescale Survival Inversion Across ' | desc_match=True
+  Zenodo 25760245 (2026-12-29, access=restricted, files=0): 'Two 90-99 AU Trans-Neptunian Candidates and 78 Multi-Night Outer Solar Syst' | desc_match=False
+  Zenodo 25760143 (2026-12-29, access=restricted, files=0): 'Archival CFHT MegaPrime Precoveries of the Extreme Trans-Neptunian Objects ' | desc_match=False

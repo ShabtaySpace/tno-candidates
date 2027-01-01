@@ -1,0 +1,169 @@
+# version=2022
+# observatory
+! mpcCode W84
+! name Cerro Tololo Inter-American Observatory-DECam
+# submitter
+! name O. Shabtay
+# observers
+! name C. Smith
+# measurers
+! name O. Shabtay
+# telescope
+! name Victor M. Blanco 4-m Telescope (DECam)
+! design Reflector
+! aperture 4.0
+! fRatio 2.7
+! detector CCD
+# comment
+! line Archival DECam (W84) candidate ESF-002; NOIRLab program 2014A-0412 (PI: Rest).
+! line Astrometry extracted from public NOIRLab NSC DR2 (Gaia2; Nidever et al. 2021).
+! line obsTime: UTC midpoint (MJD-OBS + 75.0s). DECam natural r mag omitted (MPC band r deprecated).
+! line Verification archive (local Rev 04; prior v1.0 concept DOI 10.5281/zenodo.25869185).
+trkSub|mode|stn|obsTime                 |ra         |dec        |rmsRA|rmsDec|astCat|remarks
+ESF002|CCD |W84|2014-03-29T05:55:59.716Z|242.9843715|-19.0495741| 0.10|  0.10|Gaia2 |NOIRLab 2014A-0412; EXPNUM=296670; CCD 17; NSC DR2 DECam r=22.73 AB omitted (MPC r deprecated)
+ESF002|CCD |W84|2014-03-29T05:58:58.042Z|242.9843430|-19.0495481| 0.10|  0.10|Gaia2 |NOIRLab 2014A-0412; EXPNUM=296671; CCD 17; NSC DR2 DECam r=22.54 AB omitted (MPC r deprecated)
+
+# observatory
+! mpcCode W84
+! name Cerro Tololo Inter-American Observatory-DECam
+# submitter
+! name O. Shabtay
+# observers
+! name H. Bouy
+# measurers
+! name O. Shabtay
+# telescope
+! name Victor M. Blanco 4-m Telescope (DECam)
+! design Reflector
+! aperture 4.0
+! fRatio 2.7
+! detector CCD
+# comment
+! line Archival DECam (W84) candidate ESF-002; NOIRLab program 2014A-0035 (PI: H. Bouy).
+! line Astrometry extracted from public NOIRLab NSC DR2 (Gaia2; Nidever et al. 2021).
+! line obsTime: UTC midpoint (MJD-OBS + 35.0s). DECam natural i mag omitted (MPC band i deprecated).
+trkSub|mode|stn|obsTime                 |ra         |dec        |rmsRA|rmsDec|astCat|remarks
+ESF002|CCD |W84|2014-05-08T07:25:06.323Z|242.1828167|-18.7938933| 0.10|  0.10|Gaia2 |NOIRLab 2014A-0035; EXPNUM=312168; CCD 53; NSC DR2 DECam i=21.51 AB omitted (MPC i deprecated)
+ESF002|CCD |W84|2014-05-08T07:26:43.957Z|242.1827927|-18.7939006| 0.10|  0.10|Gaia2 |NOIRLab 2014A-0035; EXPNUM=312169; CCD 47; NSC DR2 DECam i=21.36 AB omitted (MPC i deprecated)
+ESF002|CCD |W84|2014-05-08T07:28:21.528Z|242.1827826|-18.7938960| 0.10|  0.10|Gaia2 |NOIRLab 2014A-0035; EXPNUM=312170; CCD 56; NSC DR2 DECam i=21.37 AB omitted (MPC i deprecated)
+ESF002|CCD |W84|2014-05-08T07:31:40.544Z|242.1827052|-18.7938475| 0.10|  0.10|Gaia2 |NOIRLab 2014A-0035; EXPNUM=312172; CCD 58; NSC DR2 DECam i=21.44 AB omitted (MPC i deprecated)
+ESF002|CCD |W84|2014-05-08T07:33:19.163Z|242.1826613|-18.7938603| 0.10|  0.10|Gaia2 |NOIRLab 2014A-0035; EXPNUM=312173; CCD 53; NSC DR2 DECam i=21.52 AB omitted (MPC i deprecated)
+
+# observatory
+! mpcCode W84
+! name Cerro Tololo Inter-American Observatory-DECam
+# submitter
+! name O. Shabtay
+# observers
+! name D. Herrera
+! name D. James
+# measurers
+! name O. Shabtay
+# telescope
+! name Victor M. Blanco 4-m Telescope (DECam)
+! design Reflector
+! aperture 4.0
+! fRatio 2.7
+! detector CCD
+# comment
+! line Archival DECam (W84) candidate ESF-002; NOIRLab program 2013B-0536 (PI: Allen).
+! line Astrometry and native DECam VR mag from public NOIRLab NSC DR2 (Gaia2; Nidever et al. 2021).
+! line obsTime: UTC midpoint (MJD-OBS + 20.0s; 40s exposure).
+trkSub|mode|stn|obsTime                 |ra         |dec        |rmsRA|rmsDec|astCat|mag  |band|remarks
+ESF002|CCD |W84|2015-05-20T08:19:26.472Z|244.5236471|-18.3926780| 0.10|  0.10|Gaia2 |21.93|VR  |NOIRLab 2013B-0536; EXPNUM=439020; CCD 29; NSC DR2 native DECam VR
+
+# observatory
+! mpcCode W84
+! name Cerro Tololo Inter-American Observatory-DECam
+# submitter
+! name O. Shabtay
+# observers
+! name D. Herrera
+# measurers
+! name O. Shabtay
+# telescope
+! name Victor M. Blanco 4-m Telescope (DECam)
+! design Reflector
+! aperture 4.0
+! fRatio 2.7
+! detector CCD
+# comment
+! line Archival DECam (W84) candidate ESF-002; NOIRLab program 2013B-0536 (PI: Allen).
+! line Astrometry and native DECam VR mag from public NOIRLab NSC DR2 (Gaia2; Nidever et al. 2021).
+! line obsTime: UTC midpoint (MJD-OBS + 20.0s; 40s exposure).
+trkSub|mode|stn|obsTime                 |ra         |dec        |rmsRA|rmsDec|astCat|mag  |band|remarks
+ESF002|CCD |W84|2015-05-23T08:55:04.422Z|244.4404900|-18.3719407| 0.10|  0.10|Gaia2 |22.00|VR  |NOIRLab 2013B-0536; EXPNUM=440988; CCD 29; NSC DR2 native DECam VR
+
+# observatory
+! mpcCode W84
+! name Cerro Tololo Inter-American Observatory-DECam
+# submitter
+! name O. Shabtay
+# observers
+! name C. Fuentes
+# measurers
+! name O. Shabtay
+# telescope
+! name Victor M. Blanco 4-m Telescope (DECam)
+! design Reflector
+! aperture 4.0
+! fRatio 2.7
+! detector CCD
+# comment
+! line Archival DECam (W84) candidate ESF-002; NOIRLab program 2015A-0610 (PI: C. Fuentes).
+! line Astrometry from public DAD DR2 tracklet G5sI1aC (DECam CP PLVER=V3.7; 300s VR).
+! line Parent PLVER=V3.7 headers omit astCat (and movmpc col 72 is blank); astCat=UNK avoids guess.
+! line Shared tracklet aggregate VR=22.5 omitted from ADES mag/band fields.
+trkSub|mode|stn|obsTime                 |ra         |dec        |rmsRA|rmsDec|astCat|remarks
+ESF002|CCD |W84|2015-06-21T01:59:10.879Z|243.6711670|-18.1903610| 0.10|  0.10|UNK   |NOIRLab 2015A-0610; EXPNUM=452554; CCD 40; DAD DR2 PLVER=V3.7 (astCat UNK); aggregate VR=22.5 omitted
+ESF002|CCD |W84|2015-06-21T03:38:35.632Z|243.6694580|-18.1899720| 0.10|  0.10|UNK   |NOIRLab 2015A-0610; EXPNUM=452572; CCD 40; DAD DR2 PLVER=V3.7 (astCat UNK); aggregate VR=22.5 omitted
+ESF002|CCD |W84|2015-06-22T04:31:57.628Z|243.6441250|-18.1843060| 0.10|  0.10|UNK   |NOIRLab 2015A-0610; EXPNUM=452838; CCD 40; DAD DR2 PLVER=V3.7 (astCat UNK); low throughput MAGZERO=30.19; aggregate VR=22.5 omitted
+ESF002|CCD |W84|2015-06-22T06:15:25.442Z|243.6422920|-18.1838330| 0.10|  0.10|UNK   |NOIRLab 2015A-0610; EXPNUM=452856; CCD 40; DAD DR2 PLVER=V3.7 (astCat UNK); aggregate VR=22.5 omitted
+
+# observatory
+! mpcCode W84
+! name Cerro Tololo Inter-American Observatory-DECam
+# submitter
+! name O. Shabtay
+# observers
+! name A. Drlica-Wagner
+! name E. Nielsen
+# measurers
+! name O. Shabtay
+# telescope
+! name Victor M. Blanco 4-m Telescope (DECam)
+! design Reflector
+! aperture 4.0
+! fRatio 2.7
+! detector CCD
+# comment
+! line Archival DECam (W84) candidate ESF-002; NOIRLab program 2019A-0305 (DELVE; PI: Drlica-Wagner).
+! line Astrometry extracted from public NOIRLab NSC DR2 (Gaia2; Nidever et al. 2021).
+! line obsTime: UTC midpoint (MJD-OBS + 45.0s). DECam natural g/i mags omitted (MPC g/i deprecated).
+trkSub|mode|stn|obsTime                 |ra         |dec        |rmsRA|rmsDec|astCat|remarks
+ESF002|CCD |W84|2019-05-13T08:55:32.135Z|255.1840368|-16.8234583| 0.10|  0.10|Gaia2 |NOIRLab 2019A-0305; EXPNUM=857520; CCD 45; NSC DR2 DECam g=23.33 AB omitted (MPC g deprecated)
+ESF002|CCD |W84|2019-05-14T05:33:24.346Z|255.1629707|-16.8184933| 0.10|  0.10|Gaia2 |NOIRLab 2019A-0305; EXPNUM=857810; CCD 18; NSC DR2 DECam i=21.71 AB omitted (MPC i deprecated)
+ESF002|CCD |W84|2019-05-14T09:06:55.231Z|255.1592136|-16.8176498| 0.10|  0.10|Gaia2 |NOIRLab 2019A-0305; EXPNUM=857916; CCD 18; NSC DR2 DECam g=23.42 AB omitted (MPC g deprecated)
+
+# observatory
+! mpcCode W84
+! name Cerro Tololo Inter-American Observatory-DECam
+# submitter
+! name O. Shabtay
+# observers
+! name M. McNanna
+! name A. Hughes
+# measurers
+! name O. Shabtay
+# telescope
+! name Victor M. Blanco 4-m Telescope (DECam)
+! design Reflector
+! aperture 4.0
+! fRatio 2.7
+! detector CCD
+# comment
+! line Archival DECam (W84) candidate ESF-002; NOIRLab program 2019A-0305 (DELVE; PI: Drlica-Wagner).
+! line Astrometry extracted from public NOIRLab NSC DR2 (Gaia2; Nidever et al. 2021).
+! line obsTime: UTC midpoint (MJD-OBS + 45.0s). DECam natural g mag omitted (MPC band g deprecated).
+trkSub|mode|stn|obsTime                 |ra         |dec        |rmsRA|rmsDec|astCat|remarks
+ESF002|CCD |W84|2019-06-06T06:25:33.536Z|254.5496470|-16.6944949| 0.10|  0.10|Gaia2 |NOIRLab 2019A-0305; EXPNUM=862643; CCD 46; NSC DR2 DECam g=22.91 AB omitted (MPC g deprecated)

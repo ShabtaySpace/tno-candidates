@@ -1,0 +1,32 @@
+{
+  "date_utc": "2027-01-01",
+  "sbdb": {
+    "n_plutinos_in_box": 31,
+    "exact_6d_matches": [],
+    "min_d_node_deg": 3.59
+  },
+  "skybot": {
+    "2014-05-08": {
+      "in_600as": 1,
+      "within_120as": []
+    },
+    "2015-05-20": {
+      "in_600as": 10,
+      "within_120as": []
+    },
+    "2019-05-13": {
+      "in_600as": 5,
+      "within_120as": []
+    }
+  },
+  "mpc_distant": {
+    "MPC_distant": "<urlopen error timed out>",
+    "WWW_MPC_distant": "<urlopen error timed out>"
+  },
+  "astorb_head": {
+    "last_modified": "Fri, 01 Jan 2027 05:02:37 GMT",
+    "size_bytes": "113525334"
+  },
+  "other_esf_sbdb": {},
+  "sbdb_all_distant_count": 10292
+}

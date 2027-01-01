@@ -1,0 +1,24 @@
+ESF-002 — Archival Trans-Neptunian Object Candidate Release Statement (Version 1.1)
+Date (UTC): 2027-01-01
+Author: Ori Shabtay (independent researcher)
+Concept DOI: https://doi.org/10.5281/zenodo.25869185 (supersedes v1.0 doi:10.5281/zenodo.25869186)
+Repository: https://github.com/ShabtaySpace/tno-candidates/tree/ESF-002
+
+Summary of Verified Release_Final (Version 1.1) Parameters:
+- Internal label: ESF-002 (unsubmitted archival candidate; not yet submitted to MPC; no official designation).
+- Data: 17 CTIO Blanco 4 m / DECam (W84) exposures across 3 oppositions (2014-03-29 to 2019-06-06 UTC; 1895.02 d; 5.19 yr),
+  all converted to verified UTC exposure midpoints; 7 MPC obsBlocks with human observers from archived HDU0 parent FITS headers.
+- Orbit (common epoch MJD 57353.80642361 UTC / 57353.80721276 TDB, JPL DE440 perturbed N-body):
+    a = 39.3489 +/- 0.0027 au, e = 0.240700 +/- 0.000039, i = 17.662272 +/- 0.000076 deg
+    q = 29.87758 au, Q = 48.8202 au, P_kep_bary = 246.665 +/- 0.025 sidereal yr
+    2D RMS = 0.1046" (17 exp) / 0.0602" (16 exp excl. low-throughput row 12)
+    Out-of-fit validation frame (2015-06-24 UTC, EXPNUM=453663): 0.085" offset (+/-0.012" formal centroid error)
+    Leave-one-opposition-out complete seasons D^2/dof = 0.47-1.28 (0.25 in 2015 excl. row 12)
+- Dynamics (Galilean COM-shifted 4th-order Yoshida symplectic, initialized from JPL DE440):
+    10 Myr (dt=0.20 yr, 1,000 yr analysis cadence): 51/51 particles in 3:2 resonance, sampled A_dev = 41.23 deg, sampled min d_Nep = 18.08 au (17.89 au all 51)
+    30 Myr (dt=0.20 yr): 5/5 resonant, all 5 circulating retrograde in unwrapped omega (-5.60 to -2.92 turns)
+- Photometry & Conditional Diameter Envelopes (p_V = 8-12% / broad 4-20%):
+    g-i = +1.66 +/- 0.20 mag (24.2 hr short baseline)
+    H_V = 8.00 +/- 0.23 mag (Lupton/Jester g,r) -> 87-131 km (67-186 km broad)
+    H_V = 7.70 +/- 0.25 mag (illustrative g,i/VR) -> 111-136 km fixed, 99-152 km incl. err (76-215 km broad)
+- Pre-submission ADES XML SHA-256: 2df2e392f0de6df5b4c5bed22065ef14d03aaf8c86d917629ad96e0a7b1feefa

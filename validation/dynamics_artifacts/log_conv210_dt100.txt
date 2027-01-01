@@ -1,0 +1,1 @@
+DONE: total=1.00e+06 yr, dt=0.100 yr, clones=5 | librate_3:2=5/5 (100.0%) | ejected=0 | max|dE/E|=5.32e-07 | max|dL/L|=4.15e-13

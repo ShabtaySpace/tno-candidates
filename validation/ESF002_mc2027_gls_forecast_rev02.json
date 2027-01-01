@@ -1,0 +1,86 @@
+{
+  "revision": "Revision_02",
+  "scenario": "Two simulated 2027-06-24 CTIO exposures (MJD 61580.15, 61580.23 UTC) with 0.10\" random per-axis error + 0.05\" shared nightly systematic offset (2x2 per-coordinate block covariance [[0.0125, 0.0025], [0.0025, 0.0125]] arcsec^2)",
+  "pre_2027": {
+    "a_au": 39.34887268805005,
+    "sigma_a_au": 0.0026523873591579573,
+    "sigma_a_over_a": 6.740694657723871e-05
+  },
+  "post_2027_gls_authoritative": {
+    "sigma_a_au_formal": 0.002169935759256467,
+    "sigma_a_over_a_formal": 5.51460717516184e-05,
+    "improvement_pct_vs_pre2027": 18.19,
+    "empirical_mc_100trials": {
+      "n_trials": 100,
+      "empirical_std_a_au": 0.002030783623384003,
+      "empirical_std_a_over_a": 5.1609702760321677e-05,
+      "formal_sigma_a_median_au": 0.002169935759256467,
+      "z_score_std": 0.9359142445677742,
+      "coverage_1sigma_pct": 71.0,
+      "coverage_2sigma_pct": 96.0,
+      "frac_below_1e5": 0.0
+    }
+  },
+  "post_2027_diagonal_comparison": {
+    "diag_0p10_sigma_a_au": 0.0021694701573071137,
+    "diag_0p10_sigma_a_over_a": 5.51342391260521e-05,
+    "diag_0p10_improvement_pct": 18.21,
+    "diag_0p10_empirical_std_a_au": 0.002030889675218477,
+    "diag_0p10_coverage_1sigma_pct": 71.0,
+    "diag_0p10_coverage_2sigma_pct": 96.0,
+    "diag_eff_sqrt0125_sigma_a_au": 0.0021697038724866552,
+    "diag_eff_sqrt0125_sigma_a_over_a": 5.514017872094154e-05
+  },
+  "sky_ellipse_2032_before_vs_after_2027_gls": {
+    "before_2027_recovery": {
+      "mjd_utc": 63419.0,
+      "date_utc": "2032-07-06",
+      "ra_deg": 284.820108,
+      "dec_deg": -8.841231,
+      "delta_au": 30.6366,
+      "rate_ra_cosdec_as_hr": -3.856,
+      "rate_dec_as_hr": -0.206,
+      "unit_mahal_major_as": 3.582,
+      "unit_mahal_minor_as": 0.1817,
+      "conf68_major_as": 5.428,
+      "conf68_minor_as": 0.2752,
+      "pa_deg": 71.64,
+      "cov_sky_as2": [
+        [
+          11.563589738907941,
+          3.826668856713208
+        ],
+        [
+          3.8266688567130096,
+          1.3029594748027342
+        ]
+      ]
+    },
+    "after_2027_gls_recovery": {
+      "mjd_utc": 63419.0,
+      "date_utc": "2032-07-06",
+      "ra_deg": 284.820108,
+      "dec_deg": -8.841231,
+      "delta_au": 30.6366,
+      "rate_ra_cosdec_as_hr": -3.856,
+      "rate_dec_as_hr": -0.206,
+      "unit_mahal_major_as": 0.247,
+      "unit_mahal_minor_as": 0.0983,
+      "conf68_major_as": 0.375,
+      "conf68_minor_as": 0.1489,
+      "pa_deg": 71.64,
+      "cov_sky_as2": [
+        [
+          0.05600262393518019,
+          0.01537792139743881
+        ],
+        [
+          0.015377921397439246,
+          0.014763211104693395
+        ]
+      ]
+    },
+    "major_axis_reduction_factor": 14.5,
+    "minor_axis_reduction_factor": 1.85
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "revision": "Revision_04",
+  "mpc_valid_values_table_date": "2026-12-16",
+  "mpc_valid_values_source": "https://docs.minorplanetcenter.net/mpc-ops-docs/observations/valid-ades-values/",
+  "n_obs_blocks": 7,
+  "n_obs": 17,
+  "xml_psv_all_blocks_context_and_obs_exact_parity": true,
+  "xsd_validation": "XSD_PASS",
+  "pii_check": "PASS",
+  "bands_used_in_submission_ades": {
+    "VR": 2
+  },
+  "deprecated_bands_in_submission_ades": [],
+  "omitted_photometry_rows": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "photometry_policy_note": "Official MPC band table (2026-12-16) lists VR (DECam wide) as Allowed=True, Deprecated=False, whereas generic g, r, i are Allowed=True, Deprecated=True (restricted to historic astrometry) and Sg/Sr/Si or Pg/Pr/Pi represent distinct Sloan/Pan-STARRS systems. Because NSC DR2 calibrates DECam g, r, i onto the DECam natural AB system (Nidever et al. 2021), optional mag/band are omitted on rows 1-7 and 14-17 (as well as aggregate DAD rows 10-13) in the MPC submission copy while native DECam VR is retained on rows 8-9 and full research photometry is preserved in ESF002_exposure_manifest_rev04.csv, ESF002_photometry_rev02.json, and Table 1.",
+  "astCats_used": {
+    "Gaia2": 13,
+    "UNK": 4
+  },
+  "observer_blocks_summary": [
+    {
+      "block_id": 1,
+      "rows": [
+        1,
+        2
+      ],
+      "propid": "2014A-0412",
+      "observers_mpc": [
+        "C. Smith"
+      ],
+      "hdu0_observer_raw": "C.Smith",
+      "measurers_mpc": [
+        "O. Shabtay"
+      ],
+      "submitter_mpc": [
+        "O. Shabtay"
+      ]
+    },
+    {
+      "block_id": 2,
+      "rows": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "propid": "2014A-0035",
+      "observers_mpc": [
+        "H. Bouy"
+      ],
+      "hdu0_observer_raw": "Bouy",
+      "measurers_mpc": [
+        "O. Shabtay"
+      ],
+      "submitter_mpc": [
+        "O. Shabtay"
+      ]
+    },
+    {
+      "block_id": 3,
+      "rows": [
+        8
+      ],
+      "propid": "2013B-0536",
+      "observers_mpc": [
+        "D. Herrera",
+        "D. James"
+      ],
+      "hdu0_observer_raw": "David Herrera, David James",
+      "measurers_mpc": [
+        "O. Shabtay"
+      ],
+      "submitter_mpc": [
+        "O. Shabtay"
+      ]
+    },
+    {
+      "block_id": 4,
+      "rows": [
+        9
+      ],
+      "propid": "2013B-0536",
+      "observers_mpc": [
+        "D. Herrera"
+      ],
+      "hdu0_observer_raw": "David Herrera",
+      "measurers_mpc": [
+        "O. Shabtay"
+      ],
+      "submitter_mpc": [
+        "O. Shabtay"
+      ]
+    },
+    {
+      "block_id": 5,
+      "rows": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "propid": "2015A-0610",
+      "observers_mpc": [
+        "C. Fuentes"
+      ],
+      "hdu0_observer_raw": "Cesar Fuentes",
+      "measurers_mpc": [
+        "O. Shabtay"
+      ],
+      "submitter_mpc": [
+        "O. Shabtay"
+      ]
+    },
+    {
+      "block_id": 6,
+      "rows": [
+        14,
+        15,
+        16
+      ],
+      "propid": "2019A-0305",
+      "observers_mpc": [
+        "A. Drlica-Wagner",
+        "E. Nielsen"
+      ],
+      "hdu0_observer_raw": "Alex Drlica-Wagner, Eric Nielsen",
+      "measurers_mpc": [
+        "O. Shabtay"
+      ],
+      "submitter_mpc": [
+        "O. Shabtay"
+      ]
+    },
+    {
+      "block_id": 7,
+      "rows": [
+        17
+      ],
+      "propid": "2019A-0305",
+      "observers_mpc": [
+        "M. McNanna",
+        "A. Hughes"
+      ],
+      "hdu0_observer_raw": "Mitch McNanna, Allison Hughes",
+      "measurers_mpc": [
+        "O. Shabtay"
+      ],
+      "submitter_mpc": [
+        "O. Shabtay"
+      ]
+    }
+  ]
+}

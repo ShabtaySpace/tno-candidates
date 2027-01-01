@@ -1,0 +1,8 @@
+# Portable core verification requirements for ESF-002 Revision 02 data release
+numpy>=1.24
+scipy>=1.10
+# Optional: lxml>=4.9 for Python-side XML Schema (XSD) validation
+# Optional (only needed to re-run full DE440 orbit fitting & symplectic dynamics):
+# astropy>=5.3
+# jplephem>=2.18
+# matplotlib>=3.7

@@ -1,0 +1,121 @@
+XTENSION= 'IMAGE   '           / Image extension                                
+BITPIX  =                  -32 / Bits per pixel                                 
+NAXIS   =                    2 / Number of axes                                 
+NAXIS1  =                 2046 / Axis length                                    
+NAXIS2  =                 4094 / Axis length                                    
+PCOUNT  =                    0 / No 'random' parameters                         
+GCOUNT  =                    1 / Only one group                                 
+ORIGIN  = 'NOAO-IRAF FITS Image Kernel July 2003' / FITS file originator        
+EXTNAME = 'N9      '           / Extension name                                 
+INHERIT =                    T / Inherits global header                         
+DATE    = '2015-06-29T12:08:17' / Date FITS file was generated                  
+IRAF-TLM= '2015-06-29T12:08:45' / Time of last modification                     
+WCSAXES =                    2 / WCS Dimensionality                             
+DETSEC  = '[16389:18428,6149:10236]' / Location of this CCD on Focal Plane      
+DETECTOR= 'S3-210_123194-16-1' / Detector Identifier                            
+CCDNUM  =                   40 / CCD number                                     
+DETPOS  = 'N9      '           / detector position ID                           
+GAINA   =                3.843 / [electrons/adu] Gain for amp A                 
+RDNOISEA=             5.718384 / [electrons] Read noise for amp A               
+SATURATA=              51000.0 / [adu] Saturation for amp A                     
+GAINB   =                4.096 / [electrons/adu] Gain for amp B                 
+RDNOISEB=             5.922816 / [electrons] Read noise for amp B               
+SATURATB=              48278.0 / [adu] Saturation for amp B                     
+CRPIX1  =              -2358.6 / Reference pixel on this axis                   
+CRPIX2  =                8436. / Reference pixel on this axis                   
+FPA     = 'DECAM_BKP1'         / DECam focal plane name                         
+SLOT00  = 'MCB 15 5.210000'    / Monsoon module                                 
+SLOT01  = 'DESCB 22 4.010000'  / Monsoon module                                 
+SLOT02  = 'DESCB 3 4.010000'   / Monsoon module                                 
+SLOT03  = 'CCD12 16 4.080000'  / Monsoon module                                 
+SLOT04  = 'CCD12 11 4.080000'  / Monsoon module                                 
+SLOT05  = 'CCD12 14 4.080000'  / Monsoon module                                 
+PV1_7   =   -0.002149402003709 / Projection distortion parameter                
+CUNIT1  = 'deg     '           / Axis unit                                      
+PV2_8   =    0.001291107036408 / Projection distortion parameter                
+PV2_9   =   -0.002780037253445 / Projection distortion parameter                
+CD1_1   =  -1.940687497311E-07 / Linear projection matrix                       
+LTM2_2  =                  1.0 / Detector to image transformation               
+PV2_0   =   0.0006210179732671 / Projection distortion parameter                
+PV2_1   =       1.005390564256 / Projection distortion parameter                
+PV2_2   =   0.0005124804568126 / Projection distortion parameter                
+PV2_3   =                  0.0 / PV distortion coefficient                      
+PV2_4   =    -0.00238854235747 / Projection distortion parameter                
+PV2_5   =    0.001137532746661 / Projection distortion parameter                
+PV2_6   =   0.0004177794389671 / Projection distortion parameter                
+PV2_7   =   -0.008452344829232 / Projection distortion parameter                
+LTM1_1  =                  1.0 / Detector to image transformation               
+PV1_6   =     0.00223315483187 / Projection distortion parameter                
+PV2_10  =    0.000265968964464 / Projection distortion parameter                
+PV1_4   =    0.001923935823589 / Projection distortion parameter                
+PV1_3   =                  0.0 / PV distortion coefficient                      
+PV1_2   =   0.0003503216527543 / Projection distortion parameter                
+PV1_1   =       1.006362412775 / Projection distortion parameter                
+PV1_0   =   0.0008859801646329 / Projection distortion parameter                
+PV1_9   =   -0.003286849136248 / Projection distortion parameter                
+PV1_8   =    0.001319035103574 / Projection distortion parameter                
+CD1_2   =   7.286300007275E-05 / Linear projection matrix                       
+PV1_5   =   0.0009989210231007 / Projection distortion parameter                
+CUNIT2  = 'deg     '           / Axis unit                                      
+CD2_1   =   -7.28547871677E-05 / Linear projection matrix                       
+CD2_2   =   -1.99404522939E-07 / Linear projection matrix                       
+LTV2    =                  -1. / Detector to image transformation               
+LTV1    =                  -1. / Detector to image transformation               
+PV1_10  =    0.002889611476876 / Projection distortion parameter                
+CTYPE2  = 'DEC--TPV'           / WCS projection type for this axis              
+CTYPE1  = 'RA---TPV'           / WCS projection type for this axis              
+CRVAL1  =       244.1768850647 / World coordinate on this axis                  
+CRVAL2  =      -17.99343538503 / World coordinate on this axis                  
+DESDCXTK= 'Sun Jun 28 15:28:10 2015' / DECam image conversion and crosstalk corr
+DESOSCN = 'Sun Jun 28 15:28:10 2015' / overscan corrected                       
+DESSAT  = 'Sun Jun 28 15:28:10 2015' / saturated pixels flagged                 
+NSATPIX =                15063 / Number of saturated pixels                     
+DESBIAS = 'Sun Jun 28 15:52:25 2015' / bias subtracted                          
+BIASFIL = 'DEC15A_20150620_88e70a4-Z-20150623T191604_ci[N9]' / Bias image       
+DESFLAT = 'Sun Jun 28 15:52:25 2015' / flat fielded                             
+FLATFIL = 'DEC15A_20150620_88e70a4-VRF-20150623T194902_ci[N9]' / Flat ima       
+DESILLUM= 'Sun Jun 28 15:52:25 2015' / Illumination Corrected                   
+ILLUMFIL= 'DECam_Master_20130829v3-VRI_ci[N9]' / Illumination image             
+SKYSIGMA=        2.3925678E+01 / Sky Sigma (ADU)                                
+SKYBRITE=        2.0746360E+03 / Sky Brightness (ADU)                           
+HISTORY s/deccp/Archive/DEC15A/red/20150628151849_57196VR/aux/detrend_in_0164.li
+HISTORY R/aux/detrend_out_0164.list -bpm /data/sharedfs/deccp/Archive/CAL/cal/DE
+HISTORY CamMasterCal_56475/bpm/DECam_Master_20130716_cd_40.fits -linear /data/sh
+HISTORY 57196Z/biascor/DEC15A_20150620_88e70a4-Z-20150623T191604_ci_40.fits -fla
+HISTORY r/DEC15A_20150620_88e70a4-VRF-20150623T194902_ci_VR_40.fits -illuminatio
+HISTORY am_Master_20130829v3-VRI_ci_VR_40.fits -variancetype WEIGHT -updatesky -
+SATURATE=               51000. / Global Saturate Value                          
+DESBLEED= 'Sun Jun 28 16:28:32 2015' / bleed trail masking                      
+NBLEED  = 75160  / Number of bleed trail pixels.                                
+BLDINTRP= 'Sun Jun 28 16:28:32 2015' / bleed trail interpolation                
+HISTORY hive/DEC15A/red/20150628151849_57196VR/red/dec316455/dec316455_40.fits /
+HISTORY 455/dec316455_40.fits                                                   
+FWHM    =              4.56086 / Median FWHM in pixels                          
+ELLIPTIC=           0.04644674 / Median ELLIPTICITY                             
+DESCRMSK= 'Sun Jun 28 18:48:12 2015' / Masked the image                         
+HISTORY 455_40.fits -crays -crfract 0.20 -crsig2 2.00 -lowsig 15.00 -lowwt 0.000
+AVSKY   =             2053.883                                                  
+AVSIG   =               25.047                                                  
+BPM     = 'DEC15A_20150620_88e70a4-VR-20150624T054313_od[N9]'                   
+ILLUMCOR= 'DEC15A_20150620_88e70a4-VRI_ci[N9]'                                  
+WCSDIM  =                    2                                                  
+WAT0_001= 'system=image'                                                        
+WAT1_001= 'wtype=tpv axtype=ra'                                                 
+WAT2_001= 'wtype=tpv axtype=dec'                                                
+RA1     = '16:14:44.33'        / [h] RA CCD center                              
+DEC1    = '-18:14:18.8'        / [deg] DEC CCD center                           
+CENRA1  =             243.6847 / [deg] RA CCD center                            
+CENDEC1 =            -18.23855 / [deg] DEC CCD center                           
+COR1RA1 =             243.5278 / [deg] RA CCD corner                            
+COR1DEC1=            -18.16284 / [deg] DEC CCD corner                           
+COR2RA1 =              243.527 / [deg] RA CCD corner                            
+COR2DEC1=            -18.31236 / [deg] DEC CCD corner                           
+COR3RA1 =             243.8426 / [deg] RA CCD corner                            
+COR3DEC1=            -18.16455 / [deg] DEC CCD corner                           
+COR4RA1 =              243.842 / [deg] RA CCD corner                            
+COR4DEC1=            -18.31421 / [deg] DEC CCD corner                           
+WTMAP   = 'DEC15A_20150620_88e70a4-VR-20150624T054313_ow[N9]'                   
+ARAWGAIN=                 4.36 / [e/adu] Average raw gain                       
+HISTORY Image was compressed by CFITSIO using scaled integer quantization:      
+HISTORY   q = 4.000000 / quantized level scaling parameter                      
+HISTORY 'SUBTRACTIVE_DITHER_1' / Pixel Quantization Algorithm                   
